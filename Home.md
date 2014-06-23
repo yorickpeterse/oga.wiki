@@ -12,4 +12,7 @@ From [Wikipedia][oga-wikipedia]:
 > power saws. One person stood on a raised platform, with the board below him,
 > and the other person stood underneath them.
 
+For more information, see the [README][readme].
+
 [oga-wikipedia]: https://en.wikipedia.org/wiki/Japanese_saw#Other_Japanese_saws
+[readme]: https://github.com/YorickPeterse/oga/blob/master/README.md

@@ -1,4 +1,4 @@
-## Are there any plans to make Oga pure C/Java or at least use more of it?
+## Will you use more C/Java for Oga?
 
 No. While the XML lexer is partially written in C/Java I have no interest in
 adding more of this to the Oga codebase. The reason for using C/Java here is

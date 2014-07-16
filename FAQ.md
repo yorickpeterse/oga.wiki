@@ -1,4 +1,4 @@
-> **Q: Are there any plans to make Oga pure C/Java or at least use more of it?**
+## Are there any plans to make Oga pure C/Java or at least use more of it?
 
 No. While the XML lexer is partially written in C/Java I have no interest in
 adding more of this to the Oga codebase. The reason for using C/Java here is
@@ -13,14 +13,14 @@ While a pure C/Java solution would in theory be faster it would also be a lot
 more painful to maintain. I'm also not really good at writing proper C and/or
 Java, plus I hate both languages so I prefer to avoid them.
 
-> **Q: Will Oga ever be as fast or faster than Nokogiri?**
+## Will Oga ever be as fast or faster than Nokogiri?
 
 Highly unlikely. While high performance is crucial it's simply not feasible to
 write an XML parsing library in Ruby capable of outperforming a highly optimized
 C library (libxml). Of course Oga can be fast when compared to other Ruby
 parsers, but it's unlikely to ever beat libxml.
 
-> **Q: OMG isn't parsing XML/HTML super hard?**
+## OMG isn't parsing XML/HTML super hard?
 
 Actually it's not that bad. XML itself is fairly easy to parse (given you're
 familiar with writing parsers). HTML does have some annoying differences
@@ -40,7 +40,7 @@ One tricky aspect is handling of invalid HTML. While XML is usually well
 formatted for some reason a lot of people out there are *really* bad at writing
 well formatted HTML. Missing closing tags being one of the most common mistakes.
 
-> **Q: Why are you writing an XML parser? Why not use Nokogiri?**
+## Why are you writing an XML parser? Why not use Nokogiri?
 
 See the following links:
 
@@ -59,7 +59,7 @@ up. This doesn't happen just once, it happens every time. As a result this is
 blocking me from using Rubinius which in turn lead me to start working on an
 alternative.
 
-> **Q: Are you interested in including Oga in Ruby's standard library?**
+## Are you interested in including Oga in Ruby's standard library?
 
 No. Doing so would make my life more difficult with no gain whatsoever. The
 standard library already has REXML, even though it's not very pleasant to work

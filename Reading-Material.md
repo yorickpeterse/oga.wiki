@@ -9,6 +9,7 @@ XPath specifications:
 
 * https://en.wikipedia.org/wiki/Xpath
 * http://www.w3.org/TR/xpath/
+* http://www.xmlplease.com/axis Has visual examples on how axes should be evaluated.
 
 XML/HTML specifications:
 

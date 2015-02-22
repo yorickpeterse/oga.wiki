@@ -33,7 +33,7 @@ Nokogiri (in no particular order). Most of these have been migrated here from
 
 * 2nded, the jruby version behaves completely differently. Namespaces also don't work in jruby.
 
-## ddfreyne
+## @ddfreyne
 
 Nokogiri on JRuby is unusably buggy. Take a look at these issues I reported:
 

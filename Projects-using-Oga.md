@@ -1,0 +1,11 @@
+The following projects use Oga for their XML/HTML parsing needs:
+
+* [opener-property-tagger](https://github.com/opener-project/property-tagger):
+  Property tagger for Dutch and English.
+* [rpath](https://github.com/jonahb/rpath): Query XML with just Ruby
+* [sax-machine](https://github.com/pauldix/sax-machine): A declarative SAX
+  parsing library backed by Nokogiri, Ox or Oga.
+* [supercamp](https://github.com/davekrupinski/supercamp): Wrapper for Active
+  Network Campground API
+* [traktor-nml](https://github.com/polamjag/traktor-nml): Ruby library to parse
+  NI Traktor's nml playlist file

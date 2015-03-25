@@ -56,3 +56,29 @@ succesful compile.
 Next painpoint would be nokogiri's inconsistency in some places in how it
 handles XML namespaces. The API is inconsistent and works different ways in
 different places. 
+
+## @kyledrake
+
+I need to parse in a malformed HTML document, make changes to some of the attributes, and then output it minimally processed. Nokogiri heavily processes the document.
+
+The example document I'm looking at starts out like this:
+
+```
+<link rel="shortcut icon" href="/favicon2.gif">
+<html>
+<body>
+<body background="/Test_2.gif">
+<body onload="blink();">
+
+<div align="center">
+ 
+<TITLE>Site Name</TITLE>
+```
+
+This is definitely not valid HTML, but the browser renders it just fine. When I output Nokogiri, it removes the second and third body tags, but I need them to stay there otherwise the background on the site I'm looking at goes away.
+
+I've been told Hpricot is good for situations like this, but it's no longer maintained.
+
+Oga just throws a Racc parse error when I feed it this document.
+
+I'm not pretending this is a useful feature for most people, but I would love to be able to process crazy documents like this without having to resort to regex craziness.

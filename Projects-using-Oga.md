@@ -1,5 +1,6 @@
 The following projects use Oga for their XML/HTML parsing needs:
 
+* [datagnan](https://bitbucket.org/AlexWayfer/datagnan)
 * [opener-property-tagger](https://github.com/opener-project/property-tagger):
   Property tagger for Dutch and English.
 * [rpath](https://github.com/jonahb/rpath): Query XML with just Ruby

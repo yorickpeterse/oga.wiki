@@ -7,7 +7,7 @@ Nokogiri (in no particular order). Most of these have been migrated here from
 * Nokogiri is very unstable on Rubinius, see https://github.com/sparklemotion/nokogiri/issues/1047
 * Nokogiri ships libxml and unless you set an environment variable will compile it upon Gem installation. On EC2 this takes around 10 minutes or so.
 * Nokogiri is written in C and a total pain to debug
-* Nokogiri caches a bunch of things (in particular CSS selectors) on class level and uses locks for this to make it "thread safe"
+* Nokogiri caches a bunch of things (in particular CSS selectors) on class level and uses locks for this to make it "thread safe", these caches keep growing forever
 * Nokogiri doesn't offer any sane APIs for parsing large HTML/XML documents. The pull parser only supports XML and the SAX API is a total train wreck
 * Nokogiri's documentation is limited and not very beginner friendly
 

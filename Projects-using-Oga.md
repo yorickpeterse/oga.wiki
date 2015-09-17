@@ -10,6 +10,7 @@ The following projects use Oga for their XML/HTML parsing needs:
   Network Campground API
 * [traktor-nml](https://github.com/polamjag/traktor-nml): Ruby library to parse
   NI Traktor's nml playlist file
+* [decontaminator](https://github.com/altmetric/decontaminator): Ruby HTML sanitizer based on a lightweight Oga parser.
 
 To see what Gems depend on Oga (either as runtime or development dependencies)
 you can use the following URL:

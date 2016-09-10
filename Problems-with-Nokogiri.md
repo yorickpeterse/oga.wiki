@@ -4,7 +4,7 @@ Nokogiri (in no particular order). Most of these have been migrated here from
 
 ## @yorickpeterse
 
-* Nokogiri is very unstable on Rubinius, see https://github.com/sparklemotion/nokogiri/issues/1047
+* Nokogiri is very unstable on Rubinius, see [sparklemotion/nokogiri#1047](https://github.com/sparklemotion/nokogiri/issues/1047)
 * Nokogiri ships libxml and unless you set an environment variable will compile it upon Gem installation. On EC2 this takes around 10 minutes or so.
 * Nokogiri is written in C and a total pain to debug
 * Nokogiri caches a bunch of things (in particular CSS selectors) on class level and uses locks for this to make it "thread safe", these caches keep growing forever
@@ -13,13 +13,13 @@ Nokogiri (in no particular order). Most of these have been migrated here from
 
 ## @slaught
 
-* +1 to this being a big problem: sparklemotion/nokogiri#1047
+* +1 to this being a big problem: [sparklemotion/nokogiri#1047](https://github.com/sparklemotion/nokogiri/issues/1047)
 * Not fully thread safe
 * Bad abstractions over libxml. 
 
 ## @postmodern
 
-* JRuby support, see sparklemotion/nokogiri#521
+* JRuby support, see [sparklemotion/nokogiri#521](https://github.com/sparklemotion/nokogiri/issues/521)
 * The [weak detection](https://github.com/sparklemotion/nokogiri/blob/master/lib/nokogiri/xml/node.rb#L106) of CSS-path vs. XPath. I prefer how jQuery differentiates between CSS-path and XPath.
 * Cannot use XPath/CSS-path with SAX. It should be possible to convert XPath/CSS-path into state machines that match each node incrementally.
 * When parsing large and complex XML documents (+5Mb), Nokogiri will create Ruby objects for every libxml2 node. Would rather prefer an opaque lazy interface to the libxml2 document.
@@ -37,12 +37,12 @@ Nokogiri (in no particular order). Most of these have been migrated here from
 
 Nokogiri on JRuby is unusably buggy. Take a look at these issues I reported:
 
-* sparklemotion/nokogiri#1077
-* sparklemotion/nokogiri#1078
-* sparklemotion/nokogiri#1079
-* sparklemotion/nokogiri#1080
-* sparklemotion/nokogiri#1081
-* sparklemotion/nokogiri#1084
+* [sparklemotion/nokogiri#1077](https://github.com/sparklemotion/nokogiri/issues/1077)
+* [sparklemotion/nokogiri#1078](https://github.com/sparklemotion/nokogiri/issues/1078)
+* [sparklemotion/nokogiri#1079](https://github.com/sparklemotion/nokogiri/issues/1079)
+* [sparklemotion/nokogiri#1080](https://github.com/sparklemotion/nokogiri/issues/1080)
+* [sparklemotion/nokogiri#1081](https://github.com/sparklemotion/nokogiri/issues/1081)
+* [sparklemotion/nokogiri#1084](https://github.com/sparklemotion/nokogiri/issues/1084)
 
 All of these issues were uncovered by the nanoc test cases.
 
